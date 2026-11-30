@@ -6,12 +6,18 @@
 }
 
 body {
+    height: 100vh;
     background: #0e0e0e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 h1 {
-    color: aqua;
-    background: green;
+    font-size: 30px;
+    font-style: italic;
+    color: #000;
+    background: #fff;
     padding: 10px;
     border-radius: 10px;
 }
