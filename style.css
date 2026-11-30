@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: #0e0e0e;
+}
+
+h1 {
+    color: aqua;
+    background: green;
+    padding: 10px;
+    border-radius: 10px;
+}
