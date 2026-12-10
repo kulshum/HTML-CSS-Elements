@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: #181818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.liquid-container {
+    width: 70px;
+    height: 70px;
+    margin: 150px auto;
+    position: relative;
+    background: linear-gradient(
+            180deg,
+            #5ee7ff,
+            #168cff,
+            #0057d9
+        );
+    border-radius: 50%;
+    box-shadow: 0 8px 25px rgba(0, 120, 255, 0.4),
+            inset 0 3px 8px rgba(255, 255, 255, 0.4);
+    animation: grow 3s infinite ease-in-out;
+}
+
+.drop-one {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border-radius: 50%;
+    background: linear-gradient(
+            180deg,
+            #8affea,
+            #00c9b7
+        );
+    box-shadow: 0 5px 15px rgba(0, 200, 180, 0.3);
+    animation: move-left 3s infinite ease-in-out;
+}
+
+/* Another moving blob */
+.drop-two {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    border-radius: 50%;
+    background: linear-gradient(
+    180deg,
+    #b5f7ff,
+    #00a8ff
+    );
+
+    box-shadow: 0 5px 15px rgba(0, 170, 255, 0.3);
+    animation: move-up 3.5s infinite ease-in-out;
+}
+
+@keyframes grow {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes move-left {
+    0%, 100% {
+        transform: translateX(-60px) scale(0.8);
+    }
+
+    50% {
+        transform: translateX(60px) scale(1);
+    }
+}
+
+@keyframes move-up {
+    0%, 100% {
+        transform: translateY(55px) scale(1);
+    }
+
+    50% {
+        transform: translateY(-55px) scale(0.8);
+    }
+}
